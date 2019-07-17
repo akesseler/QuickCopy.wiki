@@ -1,1 +1,3 @@
 Welcome to the QuickCopy wiki!
+
+The whole documentation coming soon...
