@@ -12,6 +12,7 @@ Some of the program features are:
 - file selection by using filter patterns like *.exe,
 - usage of UNC file and folder paths,
 - documentation of activities by writing log files,
+- resolving symbolic links at source site,
 - and many more.
 
 ## Examples
@@ -99,13 +100,9 @@ $> qcp -v -s "c:\source" -p "*.*" -t "\\file-server\users\public\data-save"
 ## Future Visions
 
 In the future the program _QuickCopy_ might be able to:
-- resolve symbolic links to the source files,
-- slow down the copy speed by a `--velocity` option, and
+- slow down copy speed by a `--velocity` option, and
 - rename an already existing file if option `--overwrite` is not provided.
 
 ## Known Bugs
 
-The internal error handling causes the deletion of target files if parameter `--overwrite` 
-is **not** used and the file(s) to copy already exist in the target folder. Therefore, it 
-is recommended to use parameter `--overwrite` to force a replacement of possibly existing 
-target files.
+No bugs known in version 1.0.3 at the moment.
