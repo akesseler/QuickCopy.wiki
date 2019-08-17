@@ -105,4 +105,4 @@ In the future the program _QuickCopy_ might be able to:
 
 ## Known Bugs
 
-No bugs known in version 1.0.3 at the moment.
+No bugs known in current version at the moment.
